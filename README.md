@@ -1,6 +1,7 @@
 # Online Code Editor For HTML CSS JS
 
-A simple and interactive Online Code Editor built using HTML, CSS, and JavaScript. This application allows users to write HTML, CSS, and JavaScript code and instantly preview the output in real time.
+
+A web-based Online Code Editor built using HTML, CSS, and JavaScript. The application allows users to write HTML, CSS, and JavaScript code and instantly preview the output in real time.
 
 ## Features
 
@@ -8,16 +9,23 @@ A simple and interactive Online Code Editor built using HTML, CSS, and JavaScrip
 - HTML Editor
 - CSS Editor
 - JavaScript Editor
+- Separate editing panels for each language
 
 ### Live Preview
-- Run code and view output instantly
-- Real-time rendering using an iframe
-- Supports HTML, CSS, and JavaScript execution
+- Real-time code execution
+- Auto-run preview on code changes
+- Instant rendering using an iframe
+
+### Editor Controls
+- Run Code button
+- Reset Editor button
+- Download Project Files
+- Fullscreen Preview
 
 ### User Interface
-- Clean and responsive layout
-- Separate panels for code and preview
-- Easy-to-use design
+- Responsive design
+- Clean and intuitive layout
+- Side-by-side editor and preview sections
 
 ## Technologies Used
 
@@ -58,12 +66,14 @@ Through this project, I learned:
 
 - DOM Manipulation
 - Event Handling
-- JavaScript Template Literals
 - Dynamic Content Rendering
+- JavaScript Functions
+- Template Literals
 - iframe Integration
+- File Download Handling
+- Browser Fullscreen API
 - Responsive Web Design
-- HTML, CSS, and JavaScript Integration
-
+- Git & GitHub Workflow
 
 ## Author
 
