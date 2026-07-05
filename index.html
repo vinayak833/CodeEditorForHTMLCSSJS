@@ -1,28 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Online Code Editor</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Code Editor</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Online Code Editor</h1>
-<div class="container">
-<div class="editor">
-<h3>HTML</h3>
-<textarea id="html-code"></textarea>
-<h3>CSS</h3>
-<textarea id="css-code"></textarea>
-<h3>JavaScript</h3>
-<textarea id="js-code"></textarea>
-<button onclick="runCode()">Run Code</button>
-</div>
-<div class="preview">
-<h3>Live Preview</h3>
-<iframe id="output"></iframe>
-</div>
-</div>
-<script src="script.js"></script>
+
+    <h1>Online Code Editor</h1>
+
+    <div class="container">
+
+        <div class="editor">
+
+            <h3>HTML</h3>
+            <textarea id="html-code"></textarea>
+
+            <h3>CSS</h3>
+            <textarea id="css-code"></textarea>
+
+            <h3>JavaScript</h3>
+            <textarea id="js-code"></textarea>
+
+            <div class="button-group">
+                <button onclick="runCode()">Run Code</button>
+                <button onclick="resetCode()">Reset</button>
+                <button onclick="downloadFiles()">Download</button>
+                <button onclick="fullscreenPreview()">Fullscreen</button>
+            </div>
+
+        </div>
+
+        <div class="preview">
+            <h3>Live Preview</h3>
+            <iframe id="output"></iframe>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
